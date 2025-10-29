@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart quantity</title>
+</head>
+
+<body>
+    <button onclick="console.log(`cart quantity: ${cartQuantity}`)">Show quantity</button>
+
+
+    <button onclick="cartQuantity-=1;
+      console.log(`cart quantity is: ${cartQuantity}`)">-1</button>
+    <button onclick="cartQuantity-=2
+      console.log(`cart quantity is: ${cartQuantity}`)">-2</button>
+    <button onclick="cartQuantity -=3; console.log(`cart quantity is: ${cartQuantity}`)">-3</button>
+    <button onclick="cartQuantity-=1;
+    console.log(`removed from cart`)
+      console.log(`cart quantity is: ${cartQuantity}`)">removed from cart</button>
+
+
+    <button onclick="cartQuantity = cartQuantity + 1;
+      /*refactoring medthods*/
+      /*cartQuantity ++;*/
+      /*cartQuantity +=1*/
+      console.log(`cart quantity is: ${cartQuantity}`)">Add to Cart</button>
+
+    <button onclick="cartQuantity = cartQuantity + 2;
+      /*refactoring medthods*/
+      /*cartQuantity +=2*/
+      console.log(`cart quantity is: ${cartQuantity}`)">+2</button>
+
+    <button onclick="cartQuantity = cartQuantity + 3;
+      /*refactoring*/
+      /*cartQuantity +=3*/
+      console.log(`cart quantity is: ${cartQuantity}`)">+3</button>
+
+
+    <button onclick="cartQuantity +=4;
+      console.log(`cart quantity: ${cartQuantity}`);">+4</button>
+
+    <button onclick="cartQuantity +=5; console.log(`cart quantity ${cartQuantity}`)">+5</button>
+
+    <button onclick="cartQuantity = 0;console.log('Cart was reset'); console.log(`cart quantity: ${cartQuantity}`);">Reset cart</button>
+
+
+</body>
+
+<script>
+    // let name = "Daniel";
+    // console.log(`My name is ${name}`);
+
+    // const coffee = 5;
+    // const bagels = 6;
+    // const soop = 9;
+    // const coast = coffee + bagels + soop;
+    // const tax = coast * 0.1;
+    // const totalcoast = `${tax+coast}`;
+    // console.log(`TOtal tax (10%) is ${tax}`)
+    // console.log(`TOtal food coast is $${totalcoast}`);
+
+
+
+    // const variable2 =3;
+    // var LOL=2;
+    let cartQuantity = 0
+</script>
+
+
+</html>

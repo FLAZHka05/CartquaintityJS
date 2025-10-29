@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart quantity</title>
+</head>
+
+<body>
+    <button onclick="console.log(`cart quantity: ${cartQuantity}`)">Show quantity</button>
+
+
+    <button onclick="updateCartquantity(-1);">-1</button>
+
+
+    <button onclick="updateCartquantity(-2)">-2</button>
+    <button onclick="updateCartquantity (-3);">-3</button>
+
+
+    <button onclick="updateCartquantity(-1);
+    console.log(`removed from cart`)
+      console.log(`cart quantity is: ${cartQuantity}`)">removed from cart</button>
+
+
+    <button onclick="updateCartquantity(1) = cartQuantity + 1;
+      /*refactoring medthods*/
+      /*cartQuantity ++;*/
+      /*cartQuantity +=1*/
+      console.log(`cart quantity is: ${cartQuantity}`)">Add to Cart</button>
+
+    <button onclick="updateCartquantity(2) ;
+      /*refactoring medthods*/
+      /*cartQuantity +=2*/
+      ">+2</button>
+
+    <button onclick="updateCartquantity(3);
+      /*refactoring*/
+      /*cartQuantity +=3*/
+      ">+3</button>
+
+
+    <button onclick="updateCartquantity(4);">+4</button>
+
+    <button onclick="updateCartquantity(5);">+5</button>
+
+    <button onclick="cartQuantity = 0;console.log('Cart was reset'); console.log(`cart quantity: ${cartQuantity}`);">Reset cart</button>
+
+
+</body>
+
+<script>
+    let cartQuantity = 0
+
+    function updateCartquantity(change) {
+        if (cartQuantity + change >= 10) {
+            console.log('its full')
+            alert('the cart is full');
+        } else if (cartQuantity + change < 0) {
+            console.log('not enough items in the cart')
+
+        } else {
+            cartQuantity += change;
+            console.log(`cart quantity: ${cartQuantity}`)
+        }
+
+
+        /// with early return statement
+        if (cartQuantity + change >= 10) {
+            console.log('its full')
+            alert('the cart is full')
+            return
+        }
+        if (cartQuantity + change < 0) {
+            console.log('not enough items in the carts')
+            return
+        }
+        if (cartQuantity += change) {
+            console.log(`cart quantity: ${cartQuantity}`)
+        }
+    }
+</script>
+
+
+</html>
